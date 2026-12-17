@@ -1,8 +1,4 @@
 name: Conventional Commits
-on:
-  pull_request:
-
-
 jobs:
   lint:
     name: https://www.conventionalcommits.org
@@ -13,3 +9,5 @@ jobs:
         config-preset: angular
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+'on':
+  workflow_dispatch: null
